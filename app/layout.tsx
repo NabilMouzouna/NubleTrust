@@ -9,8 +9,8 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Nuble Auth",
-  description: "Simplify your authentication process with Nuble Auth",
+  title: "Nuble Trust",
+  description: "Simplify your authentication process with Nuble Trust",
 };
 
 export default function RootLayout({
